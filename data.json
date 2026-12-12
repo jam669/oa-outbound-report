@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05 16:37 Manila",
- "week_label": "30 Nov – 6 Dec",
+ "generated": "2026-12-12 19:43 Manila",
+ "week_label": "7–13 Dec",
  "portal_id": "44390857",
  "totals": {
   "campaigns_live": 31,
@@ -753,18 +753,6 @@
  ],
  "trend": [
   {
-   "week": "2026-09-14",
-   "label": "14–20 Sep",
-   "sent": 0,
-   "touches": 0,
-   "deals": 0,
-   "dc_held": 0,
-   "contacted": 3,
-   "new_people": 2,
-   "outreach": 970,
-   "connected": 4
-  },
-  {
    "week": "2026-09-21",
    "label": "21–27 Sep",
    "sent": 0,
@@ -807,7 +795,7 @@
    "touches": 0,
    "deals": 0,
    "dc_held": 0,
-   "contacted": 16,
+   "contacted": 15,
    "new_people": 0,
    "outreach": 282,
    "connected": 1
@@ -895,10 +883,22 @@
    "new_people": 0,
    "outreach": 0,
    "connected": 0
+  },
+  {
+   "week": "2026-12-07",
+   "label": "7–13 Dec",
+   "sent": 0,
+   "touches": 0,
+   "deals": 0,
+   "dc_held": 0,
+   "contacted": 4,
+   "new_people": 1,
+   "outreach": 0,
+   "connected": 0
   }
  ],
  "outreach": {
-  "total": 2960,
+  "total": 1990,
   "attributed": null,
   "unattributed": null,
   "this_week": 286,
@@ -1620,11 +1620,11 @@
   }
  ],
  "weekly_status": {
-  "current_week": "2026-11-30",
-  "current_label": "30 Nov – 6 Dec",
+  "current_week": "2026-12-07",
+  "current_label": "7–13 Dec",
   "latest_reported": "2026-10-19",
   "latest_label": "Oct 19–24",
-  "weeks_behind": 6,
+  "weeks_behind": 7,
   "awaiting_report": true
  },
  "results": [
