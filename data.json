@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12 23:12 Manila",
- "week_label": "7–13 Dec",
+ "generated": "2026-12-19 09:00 Manila",
+ "week_label": "14–20 Dec",
  "portal_id": "44390857",
  "totals": {
   "campaigns_live": 31,
@@ -19,7 +19,7 @@
   "deal_rate": 0.1,
   "dc_rate": 0.1,
   "outreach": 14853,
-  "contacted_this_week": 4,
+  "contacted_this_week": 8,
   "connected": 51,
   "connected_rate": 0.34
  },
@@ -753,18 +753,6 @@
  ],
  "trend": [
   {
-   "week": "2026-09-21",
-   "label": "21–27 Sep",
-   "sent": 0,
-   "touches": 0,
-   "deals": 0,
-   "dc_held": 0,
-   "contacted": 12,
-   "new_people": 9,
-   "outreach": 465,
-   "connected": 4
-  },
-  {
    "week": "2026-09-28",
    "label": "28 Sep – 4 Oct",
    "sent": 0,
@@ -783,7 +771,7 @@
    "touches": 15,
    "deals": 0,
    "dc_held": 0,
-   "contacted": 299,
+   "contacted": 297,
    "new_people": 0,
    "outreach": 619,
    "connected": 3
@@ -867,7 +855,7 @@
    "touches": 0,
    "deals": 0,
    "dc_held": 0,
-   "contacted": 5,
+   "contacted": 4,
    "new_people": 0,
    "outreach": 0,
    "connected": 0
@@ -891,14 +879,26 @@
    "touches": 0,
    "deals": 0,
    "dc_held": 0,
-   "contacted": 4,
-   "new_people": 1,
+   "contacted": 2,
+   "new_people": 0,
+   "outreach": 0,
+   "connected": 0
+  },
+  {
+   "week": "2026-12-14",
+   "label": "14–20 Dec",
+   "sent": 0,
+   "touches": 0,
+   "deals": 0,
+   "dc_held": 0,
+   "contacted": 8,
+   "new_people": 3,
    "outreach": 0,
    "connected": 0
   }
  ],
  "outreach": {
-  "total": 1990,
+  "total": 1525,
   "attributed": null,
   "unattributed": null,
   "this_week": 286,
@@ -1620,11 +1620,11 @@
   }
  ],
  "weekly_status": {
-  "current_week": "2026-12-07",
-  "current_label": "7–13 Dec",
+  "current_week": "2026-12-14",
+  "current_label": "14–20 Dec",
   "latest_reported": "2026-10-19",
   "latest_label": "Oct 19–24",
-  "weeks_behind": 7,
+  "weeks_behind": 8,
   "awaiting_report": true
  },
  "results": [
